@@ -18,6 +18,8 @@
 '''comparison between the movies earning of YRF and T-seris '''
 
 import matplotlib.pyplot as plt
+
+plt.style.use('dark_background')
 a=[2002,2003,2004,2005,2006]
 b=[244,674,45,456,565]
 plt.plot(a,b,color='blue',marker="o",linestyle=':',linewidth="5",label='earning of movies by YRF')
@@ -43,7 +45,7 @@ plt.xlabel('years')
 plt.ylabel('earning')
 plt.legend()
 
-
+print(plt.style.available)
 
 plt.show ()
 
