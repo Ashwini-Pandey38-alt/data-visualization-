@@ -20,7 +20,7 @@
 import matplotlib.pyplot as plt
 a=[2002,2003,2004,2005,2006]
 b=[244,674,45,456,565]
-plt.plot(a,b,label='earning of movies by YRF')
+plt.plot(a,b,color='blue',marker="o",linestyle=':',linewidth="5",label='earning of movies by YRF')
 
 
 plt.title('graph')
@@ -37,7 +37,7 @@ plt.legend()
 x=[2002,2003,2004,2005,2006]
 y=[212,100,30,542,230]
 
-plt.plot(x,y,">r--",label='movies by t-seris earning')
+plt.plot(x,y,color='green',marker="o",linestyle=':',linewidth="5",label='movies by t-seris earning')
 plt.title('GRAPH OF REPRESENTING THE EARNING OF THE MOVIES SINCE 2002-2006')
 plt.xlabel('years')
 plt.ylabel('earning')
