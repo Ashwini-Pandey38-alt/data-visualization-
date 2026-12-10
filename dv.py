@@ -52,7 +52,8 @@ with plt.xkcd():
     plt.grid()
     plt.show ()
 
-# BAR CHARTS(BAR PLOTS                                                                                                                                                                      )
+# BAR CHARTS(BAR PLOTS)
+                                                 )                                                                                                                     )
 
 
 
